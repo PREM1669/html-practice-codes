@@ -1,0 +1,74 @@
+.cat-image{
+ height: 50px; 
+ width: 50px;
+ object-fit: cover;
+ object-position: center;
+ border-radius: 25px;
+ margin-bottom: 7px;
+}
+.cat2-image{
+ height: 50px; 
+ width: 50px;
+ object-fit: cover;
+ object-position: center;
+ border-radius: 25px;
+margin-bottom: 7px;
+}
+.dog-image{
+ height: 50px; 
+ width: 50px;
+ object-fit: cover;
+ object-position: center;
+ border-radius: 25px;
+}
+.first-sidebar{
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  padding-left: 12px;
+  padding-top: 15px;
+  
+
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgb(41, 40, 44);
+  width: 70px;
+
+}
+.second-sidebar{
+  font-family:sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding-left: 0px;
+
+  position: fixed;
+  left: 75px;
+  top: 0;
+  bottom: 0;
+  background-color: rgb(57, 54, 60);
+  color:rgb(156, 155, 155);
+  width: 180px;
+
+}
+.inside-layout{
+   background-color: rgb(55, 55, 55);
+  width: 110px;
+  padding-left: 20px;
+  padding-top: 15px;
+ }
+ .top-part{
+  color: white;
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 150px;
+ }
+.symbol{
+  color:grey;
+  font-size: 25px;
+  font-weight: lighter;
+  margin-top: -5px;
+}

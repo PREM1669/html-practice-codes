@@ -1,0 +1,26 @@
+
+.main-div{
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+}
+
+.first-box{
+      background-color: lightpink;
+      
+      width: 100px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content:center ;
+}
+
+.second-box{
+      background-color: lightblue;
+      width: 200px;
+       
+}
+.item1{
+  background-color: black;
+  color: white;
+}

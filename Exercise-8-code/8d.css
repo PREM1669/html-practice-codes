@@ -1,0 +1,54 @@
+ P{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    
+  }
+  .first-name,
+  .second-name{
+    font-size: 20px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 150px;
+    border-radius: 8px;
+    border-width:1px;
+    margin-right: 2px;
+    border-color: rgb(200, 200, 200);
+    border-style: solid;
+    
+  }
+  .second-name{
+    margin-bottom: 16px;
+  }
+  
+  .mail{
+    font-size: 20px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 345px;
+    border-radius: 8px;
+    border-width:1px;
+    border-color: rgb(200, 200, 200);
+    border-style: solid;
+    border-color: rgb(200, 200, 200);
+    border-style: solid;
+    display: block;
+    margin-bottom: 16px;
+    
+  }
+  .sign-button{
+    width: 385px;
+    font-size: 18px;
+    font-weight: bold;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(47, 127, 231);
+    color: white;
+  }

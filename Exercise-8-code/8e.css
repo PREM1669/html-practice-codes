@@ -1,0 +1,53 @@
+
+p{
+  font-family: Arial;
+  margin-top: 00px;
+  margin-bottom: 0px;
+  
+}
+
+.Title{
+  font-size: 35px;
+  margin-bottom: 25px;
+  
+}
+
+.pickup,
+.destination{
+  background-color:rgb(238, 236, 236);
+  border: none;
+  padding-left:20px;
+  padding-right:20px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  display: block;
+  margin-bottom: 10px;
+  width: 300px;
+}
+
+.destination{
+ margin-bottom: 35px;
+  
+}
+
+.Request{
+    background-color: black;
+    color: white;
+    padding-left: 20px;
+    padding-right:20px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border: none;  
+    margin-right: 15px;
+}
+
+.set-time{
+    background-color: rgb(226, 226, 226); 
+    width:150px;
+    border: none;
+    padding-left:20px;
+    padding-right:20px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Facebook.com</title>
+  <style>
+     P{
+      font-family: Arial;
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+     .picture{
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      margin-bottom: 10px;
+      
+     }
+     .friend-request{
+      width: 200px;
+      box-shadow: 0px 0px 6px rgba(0,0,0, 0.32);
+      margin-right: 12px;
+
+     }
+     .name{
+      font-weight: bold;
+      font-size: 20px;
+      margin-left: 8px;
+      margin-bottom: 4px;
+     }
+     .list{
+      color: rgb(100, 100, 100);
+      margin-left: 8px;
+      margin-bottom: 10px;
+     }
+     .Button{
+       background-color: rgb(47, 127, 231);
+       border: none;
+       color: white;
+       padding-left: 20px;
+       padding-right: 20px;
+       padding-top: 10px;
+       padding-bottom: 10px;
+       margin-left: 8px;
+       margin-bottom: 10px;
+       border-radius:4px;
+       font-size: 16px;
+     }
+     .grid-layout{
+       display: grid;
+       grid-template-columns: 200px 200px 200px;
+       column-gap: 18px;
+       align-items:center;
+       margin-top: 10px;
+       margin-left: 6px;
+      
+     }
+  </style>
+</head> 
+<body>
+  <div class="grid-layout">
+         <div class="friend-request">
+      <div>
+        <img src="cat.jpg" class="picture">
+      </div>
+      <div>
+         <p class="name">Oliver</p>
+         <p class="list">2 mutual friends</p>
+         <div>
+          <button class="Button"> Add Friend</button>
+         </div>   
+      </div>
+     
+    </div>  
+  
+    <div class="friend-request">
+      <img src="cat2.jpg" class="picture">
+      <p class="name">Mimi</p>
+      <p class="list">3 mutual friends</p>
+      <button class="Button"> Add Friend</button>
+    </div>
+
+   <div class="friend-request"> 
+     <img src="dog.jpg" class="picture">
+     <p class="name">Rex</p>
+     <p class="list">4 mutual friends</p>
+     <button class="Button"> Add Friend</button>
+   </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+.Stretch-button{
+  background-color: green;
+  border: none;
+  color: white;
+  padding-left: 18px;
+  padding-right: 18PX;
+  padding-top: 8PX;
+  padding-bottom: 8PX;
+  font-size: 15PX;
+  cursor: pointer;
+  transition: padding-top 1s,
+      padding-left 1s,
+       padding-bottom 1s,
+       padding-right 1s;
+}
+.Stretch-button:hover{
+  padding-left: 36px;
+  padding-right: 36px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+
+}

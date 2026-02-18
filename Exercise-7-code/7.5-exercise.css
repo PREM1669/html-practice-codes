@@ -1,0 +1,40 @@
+p{
+  font-family: Arial;
+  color: rgb(100,100,100);
+  margin-top: 0px;
+  margin-bottom: 0px;
+  
+}
+.head{
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.Mail-box{
+  border-width: 2px;
+  width: 400px;
+  border-style: solid;
+  border-color: rgb(100,100,100);
+  border-radius: 5px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  margin-bottom: 20PX;
+}
+
+.description{
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.continue{
+  background-color: rgb(10, 102, 194);
+  border: none;
+  color: white;
+
+  font-size: 20px;
+  width:400px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-radius: 30px;
+  cursor: pointer;
+}
